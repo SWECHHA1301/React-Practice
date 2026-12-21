@@ -4,6 +4,8 @@ import ThemeChanger from './Component/ThemeChanger'
 import Decustructor from './Component/decustructor'
 import FormHandle from './Component/FormHandle'
 import TwoWayBinding from './Component/TwoWayBinding'
+import FetchAPI from './Component/FetchAPI'
+import UseEffect from './Component/UseEffect'
 
 const App = () => {
   return (
@@ -11,8 +13,10 @@ const App = () => {
       {/* <Decustructor />
       <Counter />
       <ThemeChanger />
-      <FormHandle /> */}
+      <FormHandle />
       <TwoWayBinding />
+      <FetchAPI /> */}
+      <UseEffect />
     </div>
   )
 }
